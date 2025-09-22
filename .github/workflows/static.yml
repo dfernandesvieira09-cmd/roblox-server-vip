@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servidor Roblox</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        img {
+            max-width: 300px;
+            border-radius: 10px;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 20px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        a:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+<body>
+    <h1>Servidor Roblox Original</h1>
+    <p>Mostrando a ideia e imagem do servidor original:</p>
+    <img src="https://www.roblox.com/Thumbs/Asset.ashx?AssetId=ID_DA_IMAGEM" alt="Servidor Roblox">
+    <br>
+    <a href="https://www.roblox.com/share?code=2954d31afce014419311bcaa5b0e1910&type=Server">Ir para o servidor</a>
+</body>
+</html>
